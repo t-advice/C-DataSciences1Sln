@@ -1,6 +1,8 @@
 <Solution>
+  <Folder Name="/PythonEngine/">
+    <Project Path="Analyze/Analyze.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52">
+      <Build Project="false" />
+    </Project>
+  </Folder>
   <Project Path="C#DataSciences1/C#DataSciences1.csproj" />
-  <Project Path="PythonEngine/PythonEngine.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52">
-    <Build Project="false" />
-  </Project>
 </Solution>
